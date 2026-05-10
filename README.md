@@ -25,14 +25,12 @@ A simple and responsive Calculator built using HTML, CSS, and JavaScript. This c
 
 ## Project Structure
 
-```bash
 calculator-project/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-```
 
 ## Functionality
 
